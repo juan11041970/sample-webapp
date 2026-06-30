@@ -129,6 +129,20 @@
           <version>5.0.5.RELEASE</version>
       </dependency>
 
+      <!-- https://mvnrepository.com/artifact/org.springframework/spring-web -->
+      <dependency>
+          <groupId>org.springframework</groupId>
+          <artifactId>spring-web</artifactId>
+          <version>5.0.5.RELEASE</version>
+      </dependency>
+
+      <!-- https://mvnrepository.com/artifact/org.springframework/spring-webmvc -->
+      <dependency>
+          <groupId>org.springframework</groupId>
+          <artifactId>spring-webmvc</artifactId>
+          <version>5.0.5.RELEASE</version>
+      </dependency>
+
       <dependency>
           <groupId>org.springframework</groupId>
           <artifactId>spring-aop</artifactId>
@@ -147,12 +161,12 @@
           <groupId>org.springframework</groupId>
           <artifactId>spring-aspects</artifactId>
           <version>5.0.5.RELEASE</version>
-          <exclusions>
-              <exclusion>
-                  <artifactId>aspectjweaver</artifactId>
-                  <groupId>org.aspectj</groupId>
-              </exclusion>
-          </exclusions>
+      </dependency>
+
+      <dependency>
+          <groupId>org.aspectj</groupId>
+          <artifactId>aspectjweaver</artifactId>
+          <version>1.9.25.1</version>
       </dependency>
 
       <dependency>
@@ -164,7 +178,14 @@
       <dependency>
           <groupId>org.springframework</groupId>
           <artifactId>spring-test</artifactId>
-          <version>RELEASE</version>
+          <version>5.0.5.RELEASE</version>
+      </dependency>
+
+      <dependency>
+          <groupId>javax.servlet</groupId>
+          <artifactId>javax.servlet-api</artifactId>
+          <version>3.1.0</version>
+          <scope>test</scope>
       </dependency>
 
       <!-- https://mvnrepository.com/artifact/org.gebish/geb-core -->
